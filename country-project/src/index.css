@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.cointainer{
+  max-width: 1200px;
+  margin: auto;
+}
+
+#id::-webkit-scrollbar{
+  display: none;
+}

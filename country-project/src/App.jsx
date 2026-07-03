@@ -1,0 +1,24 @@
+import React from 'react'
+import Navbar from './components/Navbar'
+import { Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import About from './pages/About'
+import Contact from './pages/Contact'
+import Country from './pages/Country'
+
+const App = () => {
+  return (
+    <div className='bg-white text-black h-screen w-full'>
+      <Navbar/>
+
+      <Routes>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/about' element={<About/>}/>
+        <Route path='/contact' element={<Contact/>}/>
+        <Route path='/country' element={<Country/>}/>
+      </Routes>
+    </div>
+  )
+}
+
+export default App
